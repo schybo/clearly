@@ -1,0 +1,25 @@
+{
+  "id": "clearly",
+  "name": "clearly",
+  "archetype": "swift-macos",
+  "tier": 3,
+  "enabled": true,
+  "autoBuild": false,
+  "directLand": false,
+  "verifyCmd": "xcodebuild -scheme WiskNext -destination 'platform=macOS' CODE_SIGNING_ALLOWED=NO build",
+  "verifyLogVerdict": "xcodebuild",
+  "prLabel": "clearly",
+  "branchPrefix": "schybo/clearly",
+  "scheme": "WiskNext",
+  "sourceRoots": [
+    "Shared"
+  ],
+  "protectedPaths": [
+    "project.yml",
+    "AppStore/"
+  ],
+  "maxBuildsPerRun": 1,
+  "maxBuildsPerDay": 2,
+  "maxOpenPrs": 2,
+  "dailyBudgetDollars": 5
+}
